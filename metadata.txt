@@ -1,0 +1,41 @@
+[general]
+name=EcoMap
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Maps recreational ecosystem service USE INTENSITY with ML (Random Forest, XGBoost). Uses Global Human Modification Index (gHM) for anthropogenic pressure. CICES v5.1 aligned, spatial cross-validation, missing data imputation.
+version=1.0.0
+author=Ömer K. ÖRÜCÜ
+email=omerorucu@sdu.edu.tr
+
+about=EcoMap v1.0.0 — QGIS plugin for mapping recreational ecosystem service use intensity
+ using machine learning (Random Forest, XGBoost).
+ Aligned with CICES v5.1. Includes spatial cross-validation, missing data imputation,
+ and Global Human Modification Index (gHM) as anthropogenic pressure layer.
+ Author: Ömer K. ÖRÜCÜ — Süleyman Demirel University.
+
+tracker=https://github.com/omerorucu/ecomap/issues
+repository=https://github.com/omerorucu/ecomap
+tags=ecosystem services, CICES, machine learning, recreation, tourism, spatial analysis, random forest, xgboost, spatial cross-validation, global human modification, gHM, human footprint
+
+homepage=https://github.com/omerorucu/ecomap
+category=Analysis
+icon=icons/potential.svg
+experimental=False
+deprecated=False
+changelog=
+    1.0.0 - First public release
+        Three Processing algorithms: use intensity analysis, KDE density,
+        prediction of similar areas.
+        Response may be a measured survey field or a neighbourhood density.
+        Arbitrary additional covariate rasters (accessibility variables).
+        Buffered spatial split sized on the empirical variogram range, plus
+        spatial block cross-validation; model selection on the spatial CV score.
+        Permutation importance and Moran's I of out-of-fold residuals.
+        Uncertainty surface and Area of Applicability mask (Meyer & Pebesma 2021).
+        Independent validation against an external observation set.
+        Grid/CRS validation of all inputs; explicit errors instead of tracebacks.
+        Provider id is 'ecomap'; install folder must be named 'ecomap'.
+        Requires QGIS 3.28+ (scoped Qt enum API).
+
+hasProcessingProvider=yes

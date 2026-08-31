@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.tif
+*.tiff
+*.zip
+.DS_Store
+Thumbs.db

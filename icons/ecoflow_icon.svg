@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a3a2a"/>
+      <stop offset="100%" stop-color="#0d1f16"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4caf72"/>
+      <stop offset="100%" stop-color="#1e7a40"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2196a8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0e6b78" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="humanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e2a"/>
+      <stop offset="100%" stop-color="#c0620a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="31" fill="url(#bgGrad)" stroke="#2d5a3d" stroke-width="1.2"/>
+
+  <!-- Topographic rings (ecosystem landscape) -->
+  <ellipse cx="32" cy="38" rx="22" ry="8" fill="none" stroke="#2d6640" stroke-width="0.8" opacity="0.6"/>
+  <ellipse cx="32" cy="38" rx="16" ry="5.5" fill="none" stroke="#2d6640" stroke-width="0.8" opacity="0.5"/>
+  <ellipse cx="32" cy="38" rx="10" ry="3.5" fill="none" stroke="#2d6640" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Flowing wave (ecosystem flow) -->
+  <path d="M10 36 Q17 30 24 36 Q31 42 38 36 Q45 30 54 36"
+        fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Leaf shape (ecosystem / nature) -->
+  <path d="M32 8 C38 14 42 20 38 28 C35 34 29 34 26 28 C22 20 26 14 32 8 Z"
+        fill="url(#leafGrad)" opacity="0.92"/>
+  <!-- Leaf vein -->
+  <path d="M32 10 C32 18 32 24 32 30"
+        fill="none" stroke="#a8e6be" stroke-width="0.9" stroke-linecap="round" opacity="0.7"/>
+  <path d="M32 18 C29 16 27 15 26 15"
+        fill="none" stroke="#a8e6be" stroke-width="0.6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M32 22 C35 20 37 19 38 19"
+        fill="none" stroke="#a8e6be" stroke-width="0.6" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Human modification indicator: footprint / heat grid (gHM) -->
+  <!-- Small grid dots indicating human pressure -->
+  <g fill="url(#humanGrad)" opacity="0.85">
+    <rect x="11" y="44" width="3" height="3" rx="0.5"/>
+    <rect x="16" y="44" width="3" height="3" rx="0.5" opacity="0.7"/>
+    <rect x="21" y="44" width="3" height="3" rx="0.5" opacity="0.5"/>
+    <rect x="11" y="49" width="3" height="3" rx="0.5" opacity="0.6"/>
+    <rect x="16" y="49" width="3" height="3" rx="0.5" opacity="0.8"/>
+    <rect x="21" y="49" width="3" height="3" rx="0.5" opacity="0.4"/>
+  </g>
+
+  <!-- Bar chart (ML / analysis) -->
+  <g>
+    <rect x="36" y="50" width="4" height="7" rx="1" fill="#4caf72" opacity="0.9"/>
+    <rect x="42" y="45" width="4" height="12" rx="1" fill="#4caf72" opacity="0.75"/>
+    <rect x="48" y="47" width="4" height="10" rx="1" fill="#4caf72" opacity="0.6"/>
+  </g>
+
+  <!-- Subtle outer glow ring -->
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#4caf72" stroke-width="0.4" opacity="0.3"/>
+</svg>

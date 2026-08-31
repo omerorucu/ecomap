@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e4d2b"/>
+      <stop offset="100%" stop-color="#0d2e18"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5dbf72"/>
+      <stop offset="100%" stop-color="#2a8a42"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="32" height="32" rx="5" fill="url(#bg)"/>
+  <!-- Leaf -->
+  <path d="M16 3 C20 7 22 12 19 17 C17 20 13 20 11 17 C8 12 10 7 16 3 Z" fill="url(#leaf)"/>
+  <!-- Leaf vein -->
+  <path d="M16 4 L16 18" stroke="#a8e6b4" stroke-width="0.8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M16 11 L13 9" stroke="#a8e6b4" stroke-width="0.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M16 14 L19 12" stroke="#a8e6b4" stroke-width="0.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Bar chart (ML) -->
+  <rect x="5"  y="24" width="4" height="5" rx="1" fill="#5dbf72" opacity="0.9"/>
+  <rect x="11" y="21" width="4" height="8" rx="1" fill="#5dbf72" opacity="0.75"/>
+  <rect x="17" y="22" width="4" height="7" rx="1" fill="#5dbf72" opacity="0.6"/>
+  <rect x="23" y="19" width="4" height="10" rx="1" fill="#5dbf72" opacity="0.85"/>
+</svg>
